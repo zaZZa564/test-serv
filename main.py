@@ -45,7 +45,8 @@ def create_note(note: NoteCreate):
     new_note = {
         "id": new_id,
         "title": note.title,
-        "content": note.content
+        "content": note.content,
+        "completed": note.completed
     }
     notes.append(new_note)
     return new_note
